@@ -25,10 +25,12 @@ public class SelectionSort {
         return changeCnt;
     }
 
-    public static void main(String[] args) {
+    public static void main(ArrayList<Integer> args) {
         SelectionSort sort = new SelectionSort();
-        ArrayList<Integer> arr = new ArrayList<>(Arrays.asList(5,2,1,3,1,2,6,9));
+        ArrayList<Integer> arr = new ArrayList<>(args);
+        System.out.println("before sort" + arr);
         sort.selectionSort(arr);
+        System.out.println("change Count "+ sort.getChangeCnt());
         System.out.println(arr);
     }
 }
